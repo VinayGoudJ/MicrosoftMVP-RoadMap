@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "htmlcrud-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/htmlcrud/HtmlcrudWebPart.js",
+          "manifest": "./src/webparts/htmlcrud/HtmlcrudWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "HtmlcrudWebPartStrings": "lib/webparts/htmlcrud/loc/{locale}.js"
+  }
+}
